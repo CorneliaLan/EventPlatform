@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.log
+
+# Rider / VSCode
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# EF Core
+Migrations/*.Designer.cs
+
+# Docker
+docker/*.env
+
+# Flutter
+**/build/
+**/.dart_tool/
+**/.packages
